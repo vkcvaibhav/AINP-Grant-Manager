@@ -585,6 +585,12 @@
             "head": "Non-Recurring Contingencies (Equipments/Works)",
             "detail": "Lightweight exhaust blower /fan",
             "amount": 58000.0
+        },
+        {
+            "date": "2026-11-19",
+            "head": "Other Recurring Contingencies (ORC)",
+            "detail": "Folder Printing ",
+            "amount": 10080.0
         }
     ],
     "latest_quarter": "Initial Allocation",
