@@ -603,6 +603,12 @@
             "head": "Non-Recurring Contingencies (Equipments/Works)",
             "detail": "Water electric pump ",
             "amount": 4999.0
+        },
+        {
+            "date": "2026-11-30",
+            "head": "Other Recurring Contingencies (ORC)",
+            "detail": "Two Farm labour: 16/11/2026 to 30/11/2026 Naginbhai and Saileshbhai",
+            "amount": 8530.0
         }
     ],
     "latest_quarter": "Initial Allocation",
