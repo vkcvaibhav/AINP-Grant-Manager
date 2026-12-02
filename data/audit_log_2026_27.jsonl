@@ -140,3 +140,4 @@
 {"timestamp": "2026-12-02T03:21:17", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-19", "head": "Other Recurring Contingencies (ORC)", "amount": 10080.0}}
 {"timestamp": "2026-12-02T03:22:09", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-25", "head": "Other Recurring Contingencies (ORC)", "amount": 73.0}}
 {"timestamp": "2026-12-02T03:23:06", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-23", "head": "Non-Recurring Contingencies (Equipments/Works)", "amount": 4999.0}}
+{"timestamp": "2026-12-02T03:23:58", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-30", "head": "Other Recurring Contingencies (ORC)", "amount": 8530.0}}
