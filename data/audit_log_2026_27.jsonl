@@ -143,3 +143,4 @@
 {"timestamp": "2026-12-02T03:23:58", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-30", "head": "Other Recurring Contingencies (ORC)", "amount": 8530.0}}
 {"timestamp": "2026-12-02T04:10:28", "financial_year": "2026-27", "action": "expenditure_delete", "details": {"date": "2026-12-02", "head": "Other Recurring Contingencies (ORC)", "amount": 5118.0}}
 {"timestamp": "2026-12-02T04:11:36", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-01", "head": "Pay and Allowances", "amount": 147034.0}}
+{"timestamp": "2026-12-02T04:12:29", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-16", "head": "Other Recurring Contingencies (ORC)", "amount": 5118.0}}
