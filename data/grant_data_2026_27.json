@@ -597,6 +597,12 @@
             "head": "Other Recurring Contingencies (ORC)",
             "detail": "ligth bill 06632000371 October ",
             "amount": 73.0
+        },
+        {
+            "date": "2026-11-23",
+            "head": "Non-Recurring Contingencies (Equipments/Works)",
+            "detail": "Water electric pump ",
+            "amount": 4999.0
         }
     ],
     "latest_quarter": "Initial Allocation",
