@@ -134,3 +134,4 @@
 {"timestamp": "2026-11-16T10:10:33", "financial_year": "2026-27", "action": "budget_upload", "details": {"document_type": "Initial Allocation", "document_date": "2026-07-28", "file": "2026-27_allocation.pdf"}}
 {"timestamp": "2026-12-02T03:17:04", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-12-02", "head": "Other Recurring Contingencies (ORC)", "amount": 5118.0}}
 {"timestamp": "2026-12-02T03:18:20", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-19", "head": "Non-Recurring Contingencies (Equipments/Works)", "amount": 50001.0}}
+{"timestamp": "2026-12-02T03:19:31", "financial_year": "2026-27", "action": "expenditure_add", "details": {"date": "2026-11-19", "head": "Non-Recurring Contingencies (Equipments/Works)", "amount": 58000.0}}
