@@ -591,6 +591,12 @@
             "head": "Other Recurring Contingencies (ORC)",
             "detail": "Folder Printing ",
             "amount": 10080.0
+        },
+        {
+            "date": "2026-11-25",
+            "head": "Other Recurring Contingencies (ORC)",
+            "detail": "ligth bill 06632000371 October ",
+            "amount": 73.0
         }
     ],
     "latest_quarter": "Initial Allocation",
