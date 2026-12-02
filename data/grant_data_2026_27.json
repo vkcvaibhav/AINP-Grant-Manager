@@ -579,12 +579,6 @@
             "head": "Non-Recurring Contingencies (Equipments/Works)",
             "detail": "Scale Tec analytical weighing scale Load capcity 200gm, Resolution 0.01 mg",
             "amount": 50001.0
-        },
-        {
-            "date": "2026-11-19",
-            "head": "Non-Recurring Contingencies (Equipments/Works)",
-            "detail": "Light weight exhaust blower /fan",
-            "amount": 58000.0
         }
     ],
     "latest_quarter": "Initial Allocation",
